@@ -41,14 +41,6 @@
       "manifestUrl": "https://github.com/lasharor/cleanyourtv-WebOS/releases/latest/download/com.cleanyourtv.manager.manifest.json"
     },
     {
-      "id": "com.github.pbalazaar.homeplus",
-      "title": "Home+",
-      "shortDescription": "<p>A tvOS-style home screen for rooted LG webOS TVs, in a Liquid Glass look.</p>",
-      "fullDescriptionUrl": "https://raw.githubusercontent.com/SiriosDev/webos-mango/refs/heads/main/description_placeholders/homeplus.html",
-      "iconUri": "https://raw.githubusercontent.com/pbalazaar/home-plus/refs/heads/main/native/img/largeIcon.png",
-      "manifestUrl": "https://github.com/pbalazaar/home-plus/releases/latest/download/com.github.pbalazaar.homeplus.manifest.json"
-    },
-    {
       "id": "io.github.ihtisham1211.nativetv",
       "title": "Native Tv",
       "shortDescription": "<p>Open-source dashboard, privacy controls and Home Assistant MQTT bridge for rooted LG webOS TVs</p>",
